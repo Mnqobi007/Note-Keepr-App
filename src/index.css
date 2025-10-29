@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nosifer&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+@import "tailwindcss";
+
+@font-face{
+    font-family : SourGummy;
+    src : url("./assets/fonts/SourGummy_SemiExpanded-Regular.ttf")
+}
+
+@theme{
+    --font-SourGummy : SourGummy;
+    --font-Henny-Penny : Henny Penny;
+    --font-Nosifer : Nosifer;
+    --font-Outfit : Outfit;
+}
