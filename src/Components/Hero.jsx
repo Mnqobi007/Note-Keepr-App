@@ -11,8 +11,8 @@ const Hero = () => {
         </div>
 
         <div className='flex justify-center flex-wrap gap-4 text-sm max-sm:text-xs'>
-          <button className='bg-yellow-400 px-8 py-3 rounded-[30px] cursor-pointer'>Take A Note</button>
-          <button className='px-8 py-3 border rounded-[30px] cursor-pointer'>Watch Demo</button>
+          <button className='bg-yellow-400 px-8 py-3 rounded-[30px] cursor-pointer font-Outfit font-semibold'>Take A Note</button>
+          <button className='px-8 py-3 border rounded-[30px] cursor-pointer font-Outfit font-semibold'>Watch Demo</button>
         </div>
 
         <div className='mt-4'>
