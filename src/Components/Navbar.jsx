@@ -10,7 +10,7 @@ function Navbar() {
   return (
     <nav>
       <div className='fixed z-10 w-full backdrop-blur-2xl flex justify-between items-center px-4 py-3 sm:px-0 xl:px-6 top-0 bg-black/90 border-b border-gray-800'>
-        <h1 className='font-Henny-Penny text-2xl flex items-center gap-2 cursor-pointer text-white'><FaPencil className='text-xl text-white'/>Kepper</h1>
+        <h1 className='font-Henny-Penny text-2xl flex items-center gap-2 cursor-pointer text-[#FACC15]'><FaPencil className='text-xl text-[#FACC15]'/>Kepper</h1>
         <nav>
           <div className='flex items-center gap-10'>
             <div className='flex items-center gap-3'>
@@ -25,7 +25,7 @@ function Navbar() {
                 
                 <div className='flex items-center gap-6'>
                     <User size={16} className='text-gray-400'/>
-                    <a href="#" className='text-white flex items-center gap-2 border border-gray-800 px-3 py-1 rounded-md'><LogOut className='text-white' size={16}/>Logout</a>
+                    <a href="#" className='text-red-400 flex items-center gap-2 border border-gray-800 px-3 py-1 rounded-md'><LogOut className='text-red-400' size={16}/>Logout</a>
                     <img
                     src="https://i.pravatar.cc/50"
                     alt="Profile"
