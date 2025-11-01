@@ -1,17 +1,42 @@
 import React from 'react'
 import { FaArrowRight } from 'react-icons/fa';
 import { FaPencil } from 'react-icons/fa6';
+import { FaSearch } from 'react-icons/fa';
+import { Settings } from 'lucide-react';
+import { User } from 'lucide-react';
+import { LogOut } from 'lucide-react';
 
-const Navbar = () => {
+function Navbar() {
   return (
-    <div className='fixed z-10 w-full backdrop-blur-2xl flex justify-between items-center px-4 py-3 sm:px-20 xl:px-32 top-0'>
-        <h1 className='font-Henny-Penny text-4xl flex items-center gap-2 cursor-pointer'><FaPencil className='text-2xl'/>Kepper</h1>
+    <nav>
+      <div className='fixed z-10 w-full backdrop-blur-2xl flex justify-between items-center px-4 py-3 sm:px-0 xl:px-6 top-0 bg-black/90 border-b border-gray-800'>
+        <h1 className='font-Henny-Penny text-2xl flex items-center gap-2 cursor-pointer text-white'><FaPencil className='text-xl text-white'/>Kepper</h1>
         <nav>
-            <a href="#" className='flex items-center gap-2 bg-yellow-400 px-4 py-2 rounded-[30px] text-white hover:bg-yellow-500 transition'>Get Started <FaArrowRight/></a>
+          <div className='flex items-center gap-10'>
+            <div className='flex items-center gap-3'>
+                <div className='flex items-center  gap-2 px-3 py-1 rounded-[30px] bg-gray-800'>
+                    <FaSearch size={16} className='text-gray-400'/>   
+                    <input type="text" placeholder='Seach projects..' className='outline-none w-full bg-transparent text-sm text-gray-300' />
+                </div>
+                <FaSearch size={16} className='text-gray-400'/>
+            </div>    
+
+                <a href="#" className='text-white flex items-center gap-2'><Settings size={16}/>Settings</a>
+                
+                <div className='flex items-center gap-6'>
+                    <User size={16} className='text-gray-400'/>
+                    <a href="#" className='text-white flex items-center gap-2 border border-gray-800 px-3 py-1 rounded-md'><LogOut className='text-white' size={16}/>Logout</a>
+                    <img
+                    src="https://i.pravatar.cc/50"
+                    alt="Profile"
+                    className="w-10 h-10 rounded-full border-2 border-gray-700 cursor-pointer hover:border-yellow-400 transition"
+                    />                    
+                </div>
+            </div>    
         </nav>
-    </div>
-  )
+      </div>
+    </nav>
+  );
 }
 
-
-export default Navbar
+export default Navbar;
