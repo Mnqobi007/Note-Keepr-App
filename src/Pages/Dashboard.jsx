@@ -26,7 +26,7 @@ const Dashboard = () => {
               <ProjectCard />
 
 
-               <button onClick={() => setShowModal(true)} className="fixed bottom-6 right-6 bg-[#06B6D4] hover:bg-[#0891b2] text-white p-4 rounded-full shadow-lg transition"><Plus size={28} /></button>
+               <button onClick={() => setShowModal(true)} className="fixed bottom-6 right-6 bg-yellow-400 hover:bg-[#0891b2] text-white px-4 py-2 cursor-pointer rounded-full shadow-lg transition flex gap-2 items-center"><Plus size={20} />New project</button>
 
           </div>
       </div>
